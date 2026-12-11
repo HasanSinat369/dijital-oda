@@ -29,7 +29,7 @@ const hotspots = [
   {
     id: "computer",
     title: "Bilgisayar",
-    text: "Bilgisayarla içli dışlı büyüdüğüm için haliyle kodlama merakı oluştu. Balıkesir Üniversitesi Bilgisayar mühendisliği 2. sınıf öğrencisiyim. öğrendiğim yazılım dilleri : C# , Python , HTML / CSS / JavaScript",
+    text: "Bilgisayarla içli dışlı büyüdüğüm için haliyle kodlama merakı oluştu. Balıkesir Üniversitesi Bilgisayar mühendisliği 2. sınıf öğrencisiyim. Öğrendiğim yazılım dilleri: C#, Python, HTML / CSS / JavaScript",
     x: 920,
     y: 470,
     w: 310,
