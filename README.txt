@@ -19,7 +19,7 @@ Metinleri değiştirmek için script.js içindeki hotspots listesindeki text ala
 - Tenis raketinin solundaki asılı yapraklar kaldırılarak yerine gerçekçi balık eklendi.
 - Balık için oltadaki yazılarla yeni tıklanılabilir alan oluşturuldu.
 
-- Sol üste "Etkileşimli Nesneler 0/8" sayacı eklendi.
+- Sol üste "Etkileşimli Nesneler 0/9" sayacı eklendi.
 - İlk kez açılan her nesnede sayaç 1 artar.
 - Sayaç yanına ampul butonu eklendi.
 - Ampul açıkken tüm nesnelerin yerleri mavi parlamayla gösterilir, tekrar basınca kapanır.
