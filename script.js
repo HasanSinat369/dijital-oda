@@ -330,6 +330,8 @@ function init(){
   });
 
   document.addEventListener("keydown", event => {
+    // Ctrl/Cmd/Alt kısayolları (ör. Ctrl+D, Ctrl++ tarayıcı zoom'u) sahneyi etkilemesin.
+    if(event.ctrlKey || event.metaKey || event.altKey) return;
     const key = event.key;
     if(key === "Escape") closeBubble();
     if(key.toLowerCase() === "d"){

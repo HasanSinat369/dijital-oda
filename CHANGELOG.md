@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-13
+- Klavye kısayolları artık Ctrl/Cmd/Alt ile birlikte basılınca çalışmıyor; böylece Ctrl+D (yer imi) veya Ctrl++ (tarayıcı zoom'u) debug modunu açmıyor ve sahneyi yakınlaştırmıyor.
+
 ## 2026-12-12
 - README.txt içindeki nesne sayacı 0/8 yerine gerçek nesne sayısına (0/9) göre düzeltildi.
 
