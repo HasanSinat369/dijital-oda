@@ -62,7 +62,7 @@ const hotspots = [
   {
     id: "filmProjector",
     title: "Film makinesi",
-    text: "Favori Filmler : Lord Of The Rings , Jurassic world , Avatar , The NorthMan , Hobbit , X-Men .",
+    text: "Favori Filmler: Lord Of The Rings, Jurassic World, Avatar, The Northman, Hobbit, X-Men.",
     x: 410,
     y: 60,
     w: 270,
@@ -73,7 +73,7 @@ const hotspots = [
   {
     id: "seriesFrame",
     title: "Dizi çerçevesi",
-    text: "Favori Diziler : Viking , The Walking Dead , From , Dark , Rick And Morty , Game Of Thrones .",
+    text: "Favori Diziler: Viking, The Walking Dead, From, Dark, Rick And Morty, Game Of Thrones.",
     x: 90,
     y: 70,
     w: 180,
@@ -84,7 +84,7 @@ const hotspots = [
   {
     id: "ps5",
     title: "PS5 kolu",
-    text: "Favori oyunlar : CS2 , Elden Ring , The Last Of Us , Skyrim , God Of War",
+    text: "Favori oyunlar: CS2, Elden Ring, The Last Of Us, Skyrim, God Of War",
     x: 610,
     y: 690,
     w: 150,

@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-14
+- Film, dizi ve oyun balonlarındaki metinlerde noktalama düzeltildi (virgül öncesi boşluklar, "The Northman" yazımı, "Jurassic World" büyük harfi).
+
 ## 2026-12-13
 - Klavye kısayolları artık Ctrl/Cmd/Alt ile birlikte basılınca çalışmıyor; böylece Ctrl+D (yer imi) veya Ctrl++ (tarayıcı zoom'u) debug modunu açmıyor ve sahneyi yakınlaştırmıyor.
 
