@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-15
+- Bilgisayar ve PS5 balonlarındaki metinlerin sonuna eksik nokta eklendi; diğer balonlarla tutarlı hale getirildi.
+
 ## 2026-12-14
 - Film, dizi ve oyun balonlarındaki metinlerde noktalama düzeltildi (virgül öncesi boşluklar, "The Northman" yazımı, "Jurassic World" büyük harfi).
 

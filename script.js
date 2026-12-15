@@ -29,7 +29,7 @@ const hotspots = [
   {
     id: "computer",
     title: "Bilgisayar",
-    text: "Bilgisayarla içli dışlı büyüdüğüm için haliyle kodlama merakı oluştu. Balıkesir Üniversitesi Bilgisayar mühendisliği 2. sınıf öğrencisiyim. Öğrendiğim yazılım dilleri: C#, Python, HTML / CSS / JavaScript",
+    text: "Bilgisayarla içli dışlı büyüdüğüm için haliyle kodlama merakı oluştu. Balıkesir Üniversitesi Bilgisayar mühendisliği 2. sınıf öğrencisiyim. Öğrendiğim yazılım dilleri: C#, Python, HTML / CSS / JavaScript.",
     x: 920,
     y: 470,
     w: 310,
@@ -84,7 +84,7 @@ const hotspots = [
   {
     id: "ps5",
     title: "PS5 kolu",
-    text: "Favori oyunlar: CS2, Elden Ring, The Last Of Us, Skyrim, God Of War",
+    text: "Favori oyunlar: CS2, Elden Ring, The Last Of Us, Skyrim, God Of War.",
     x: 610,
     y: 690,
     w: 150,
