@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-16
+- Beşiktaş forması balonundaki metinde, satır atlatmak için kullanılan uzun boşluk dizisi gerçek bir satır sonuyla değiştirildi; "Şenol Güneş :" yazımı "Şenol Güneş:" olarak düzeltildi.
+
 ## 2026-12-15
 - Bilgisayar ve PS5 balonlarındaki metinlerin sonuna eksik nokta eklendi; diğer balonlarla tutarlı hale getirildi.
 

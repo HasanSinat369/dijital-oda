@@ -106,7 +106,8 @@ const hotspots = [
   {
     id: "jersey",
     title: "Beşiktaş forması",
-    text: `Şenol Güneş :                                                                                                                                    karanlık aydınlıktan, yalan doğrudan kaçar 
+    text: `Şenol Güneş:
+karanlık aydınlıktan, yalan doğrudan kaçar
 güneş yalnız da olsa etrafa ışık saçar
 üzülme, doğruların kaderidir yalnızlık
 kargalar sürüyle kartallar yalnız uçar.`,
