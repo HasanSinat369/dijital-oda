@@ -13,6 +13,12 @@ Kullanım:
 4. Tıklayınca konuşma balonu açılmalı.
 5. D tuşuna basarsan maskeleri kontrol amaçlı görünür/gizli yapabilirsin.
 
+Klavye kısayolları:
+- Esc: açık konuşma balonunu kapatır.
+- Yön tuşları: sahnede gezinir.
+- + / - (veya fare tekerleği): yakınlaştırır / uzaklaştırır.
+- D: maskeleri görünür/gizli yapar.
+
 Metinleri değiştirmek için script.js içindeki hotspots listesindeki text alanlarını düzenle.
 
 - Oltanın tıklanılabilir alanı kaldırıldı.

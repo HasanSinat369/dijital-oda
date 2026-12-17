@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-17
+- README.txt'e klavye kısayolları (Esc, yön tuşları, +/-, D) bölümü eklendi; kısayollar artık belgelenmiş durumda.
+
 ## 2026-12-16
 - Beşiktaş forması balonundaki metinde, satır atlatmak için kullanılan uzun boşluk dizisi gerçek bir satır sonuyla değiştirildi; "Şenol Güneş :" yazımı "Şenol Güneş:" olarak düzeltildi.
 
