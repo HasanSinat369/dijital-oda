@@ -18,6 +18,7 @@ Klavye kısayolları:
 - Yön tuşları: sahnede gezinir.
 - + / - (veya fare tekerleği): yakınlaştırır / uzaklaştırır.
 - D: maskeleri görünür/gizli yapar.
+- Ctrl / Cmd / Alt ile birlikte basılan tuşlar yok sayılır; tarayıcı kısayolları (ör. Ctrl+D, Ctrl++) normal çalışır.
 
 Metinleri değiştirmek için script.js içindeki hotspots listesindeki text alanlarını düzenle.
 

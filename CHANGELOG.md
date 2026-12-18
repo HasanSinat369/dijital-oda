@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-18
+- README.txt'teki klavye kısayolları listesine, Ctrl/Cmd/Alt ile basılan tuşların sahne tarafından yok sayıldığı notu eklendi.
+
 ## 2026-12-17
 - README.txt'e klavye kısayolları (Esc, yön tuşları, +/-, D) bölümü eklendi; kısayollar artık belgelenmiş durumda.
 
