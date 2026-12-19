@@ -13,6 +13,7 @@ const ROOM_HEIGHT = 928;
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 2.4;
 const PAN_STEP = 42;
+const ZOOM_STEP = 0.12;
 
 const hotspots = [
   {
@@ -317,7 +318,7 @@ function init(){
 
   scene.addEventListener("wheel", event => {
     event.preventDefault();
-    const direction = event.deltaY > 0 ? -0.12 : 0.12;
+    const direction = event.deltaY > 0 ? -ZOOM_STEP : ZOOM_STEP;
     adjustZoom(direction);
   }, { passive:false });
 
@@ -343,8 +344,8 @@ function init(){
     if(key === "ArrowRight"){ panX -= PAN_STEP; refreshScene(); event.preventDefault(); }
     if(key === "ArrowUp"){ panY += PAN_STEP; refreshScene(); event.preventDefault(); }
     if(key === "ArrowDown"){ panY -= PAN_STEP; refreshScene(); event.preventDefault(); }
-    if(key === "+" || key === "="){ adjustZoom(0.12); event.preventDefault(); }
-    if(key === "-" || key === "_"){ adjustZoom(-0.12); event.preventDefault(); }
+    if(key === "+" || key === "="){ adjustZoom(ZOOM_STEP); event.preventDefault(); }
+    if(key === "-" || key === "_"){ adjustZoom(-ZOOM_STEP); event.preventDefault(); }
   });
 
   window.addEventListener("resize", refreshScene);

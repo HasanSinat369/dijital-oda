@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-19
+- script.js içinde 4 yerde tekrarlanan 0.12 yakınlaştırma adımı `ZOOM_STEP` sabitine alındı; davranış değişmedi.
+
 ## 2026-12-18
 - README.txt'teki klavye kısayolları listesine, Ctrl/Cmd/Alt ile basılan tuşların sahne tarafından yok sayıldığı notu eklendi.
 
