@@ -14,6 +14,7 @@ const MIN_ZOOM = 1;
 const MAX_ZOOM = 2.4;
 const PAN_STEP = 42;
 const ZOOM_STEP = 0.12;
+const PAN_MARGIN = 40; // görüntü kenarından sahne dışına taşabilecek ek kaydırma payı (px)
 
 const hotspots = [
   {
@@ -153,8 +154,8 @@ function clampPan(baseScale){
   const rect = scene.getBoundingClientRect();
   const imgW = ROOM_WIDTH * baseScale * zoom;
   const imgH = ROOM_HEIGHT * baseScale * zoom;
-  const maxX = Math.max(0, (imgW - rect.width) / 2 + 40);
-  const maxY = Math.max(0, (imgH - rect.height) / 2 + 40);
+  const maxX = Math.max(0, (imgW - rect.width) / 2 + PAN_MARGIN);
+  const maxY = Math.max(0, (imgH - rect.height) / 2 + PAN_MARGIN);
   panX = Math.max(-maxX, Math.min(maxX, panX));
   panY = Math.max(-maxY, Math.min(maxY, panY));
 }

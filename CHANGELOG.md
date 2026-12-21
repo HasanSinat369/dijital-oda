@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-21
+- script.js içinde `clampPan` fonksiyonunda iki yerde tekrarlanan 40 px kaydırma payı `PAN_MARGIN` sabitine alındı; davranış değişmedi.
+
 ## 2026-12-20
 - script.js içinde yön tuşu işleyicilerinde tekrarlanan pan + yenileme kodu `panBy(dx, dy)` yardımcı fonksiyonuna alındı; davranış değişmedi.
 
