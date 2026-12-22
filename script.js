@@ -15,6 +15,8 @@ const MAX_ZOOM = 2.4;
 const PAN_STEP = 42;
 const ZOOM_STEP = 0.12;
 const PAN_MARGIN = 40; // görüntü kenarından sahne dışına taşabilecek ek kaydırma payı (px)
+const BUBBLE_MARGIN = 12; // konuşma balonunun ekran kenarlarına bırakacağı en az boşluk (px)
+const BUBBLE_GAP = 14; // konuşma balonu ile nesnenin üst kenarı arasındaki boşluk (px)
 
 const hotspots = [
   {
@@ -264,9 +266,9 @@ function openBubble(item){
   requestAnimationFrame(() => {
     const r = getImageRect();
     const centerX = r.left + (item.x + item.w / 2) * r.scale;
-    const topY = r.top + item.y * r.scale - 14;
+    const topY = r.top + item.y * r.scale - BUBBLE_GAP;
     const bubbleRect = bubble.getBoundingClientRect();
-    const margin = 12;
+    const margin = BUBBLE_MARGIN;
     let x = centerX;
     let y = topY;
     const half = bubbleRect.width / 2;

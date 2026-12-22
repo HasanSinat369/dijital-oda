@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-22
+- script.js içinde `openBubble` fonksiyonundaki 12 px kenar boşluğu ve 14 px nesne aralığı `BUBBLE_MARGIN` ve `BUBBLE_GAP` sabitlerine alındı; davranış değişmedi.
+
 ## 2026-12-21
 - script.js içinde `clampPan` fonksiyonunda iki yerde tekrarlanan 40 px kaydırma payı `PAN_MARGIN` sabitine alındı; davranış değişmedi.
 
