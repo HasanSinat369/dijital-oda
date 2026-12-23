@@ -17,6 +17,7 @@ const ZOOM_STEP = 0.12;
 const PAN_MARGIN = 40; // görüntü kenarından sahne dışına taşabilecek ek kaydırma payı (px)
 const BUBBLE_MARGIN = 12; // konuşma balonunun ekran kenarlarına bırakacağı en az boşluk (px)
 const BUBBLE_GAP = 14; // konuşma balonu ile nesnenin üst kenarı arasındaki boşluk (px)
+const BUBBLE_BELOW_GAP = 20; // balon üstte sığmayıp nesnenin altına açıldığında bırakılan boşluk (px)
 
 const hotspots = [
   {
@@ -274,7 +275,7 @@ function openBubble(item){
     const half = bubbleRect.width / 2;
     if(x - half < margin) x = margin + half;
     if(x + half > window.innerWidth - margin) x = window.innerWidth - margin - half;
-    if(y - bubbleRect.height < margin) y = r.top + (item.y + item.h) * r.scale + bubbleRect.height + 20;
+    if(y - bubbleRect.height < margin) y = r.top + (item.y + item.h) * r.scale + bubbleRect.height + BUBBLE_BELOW_GAP;
     bubble.style.left = `${x}px`;
     bubble.style.top = `${y}px`;
   });

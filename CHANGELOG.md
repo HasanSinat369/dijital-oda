@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-23
+- script.js içinde `openBubble` fonksiyonunda balon nesnenin altına açılırken kullanılan 20 px boşluk `BUBBLE_BELOW_GAP` sabitine alındı; davranış değişmedi.
+
 ## 2026-12-22
 - script.js içinde `openBubble` fonksiyonundaki 12 px kenar boşluğu ve 14 px nesne aralığı `BUBBLE_MARGIN` ve `BUBBLE_GAP` sabitlerine alındı; davranış değişmedi.
 
