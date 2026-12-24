@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-24
+- script.js içinde `openBubble` fonksiyonundaki gereksiz `margin` takma adı kaldırılıp doğrudan `BUBBLE_MARGIN` sabiti kullanıldı; davranış değişmedi.
+
 ## 2026-12-23
 - script.js içinde `openBubble` fonksiyonunda balon nesnenin altına açılırken kullanılan 20 px boşluk `BUBBLE_BELOW_GAP` sabitine alındı; davranış değişmedi.
 

@@ -269,13 +269,12 @@ function openBubble(item){
     const centerX = r.left + (item.x + item.w / 2) * r.scale;
     const topY = r.top + item.y * r.scale - BUBBLE_GAP;
     const bubbleRect = bubble.getBoundingClientRect();
-    const margin = BUBBLE_MARGIN;
     let x = centerX;
     let y = topY;
     const half = bubbleRect.width / 2;
-    if(x - half < margin) x = margin + half;
-    if(x + half > window.innerWidth - margin) x = window.innerWidth - margin - half;
-    if(y - bubbleRect.height < margin) y = r.top + (item.y + item.h) * r.scale + bubbleRect.height + BUBBLE_BELOW_GAP;
+    if(x - half < BUBBLE_MARGIN) x = BUBBLE_MARGIN + half;
+    if(x + half > window.innerWidth - BUBBLE_MARGIN) x = window.innerWidth - BUBBLE_MARGIN - half;
+    if(y - bubbleRect.height < BUBBLE_MARGIN) y = r.top + (item.y + item.h) * r.scale + bubbleRect.height + BUBBLE_BELOW_GAP;
     bubble.style.left = `${x}px`;
     bubble.style.top = `${y}px`;
   });
