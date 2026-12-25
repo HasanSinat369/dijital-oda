@@ -215,6 +215,9 @@ function positionGlowImages(){
   });
 }
 
+// (nx, ny) odanın doğal piksel koordinatlarında bir noktadır. HIT_MASKS[id].rows[satır],
+// o satırdaki dolu piksellerin soldan sağa sıralı [başlangıç, bitiş] (dahil) aralıklarını tutar.
+// Maske yoksa nesnenin dikdörtgen alanı yeterli sayılır.
 function alphaHit(item, nx, ny){
   const localX = Math.floor(nx - item.x);
   const localY = Math.floor(ny - item.y);

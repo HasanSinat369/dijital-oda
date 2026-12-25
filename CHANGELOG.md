@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-25
+- script.js içinde `alphaHit` fonksiyonunun üstüne hitmask veri biçimini ve koordinat sistemini anlatan açıklama yorumu eklendi; davranış değişmedi.
+
 ## 2026-12-24
 - script.js içinde `openBubble` fonksiyonundaki gereksiz `margin` takma adı kaldırılıp doğrudan `BUBBLE_MARGIN` sabiti kullanıldı; davranış değişmedi.
 
