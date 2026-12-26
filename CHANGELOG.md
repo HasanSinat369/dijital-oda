@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-26
+- script.js içinde `hotspots` listesinin üstüne nesne alanlarını (`x`, `y`, `w`, `h`, `cutout`, `priority`) açıklayan yorum eklendi; davranış değişmedi.
+
 ## 2026-12-25
 - script.js içinde `alphaHit` fonksiyonunun üstüne hitmask veri biçimini ve koordinat sistemini anlatan açıklama yorumu eklendi; davranış değişmedi.
 

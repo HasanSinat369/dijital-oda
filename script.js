@@ -19,6 +19,8 @@ const BUBBLE_MARGIN = 12; // konuşma balonunun ekran kenarlarına bırakacağı
 const BUBBLE_GAP = 14; // konuşma balonu ile nesnenin üst kenarı arasındaki boşluk (px)
 const BUBBLE_BELOW_GAP = 20; // balon üstte sığmayıp nesnenin altına açıldığında bırakılan boşluk (px)
 
+// Her nesne: x, y, w, h doğal oda piksellerinde dikdörtgen alanı, cutout parlama görselini verir.
+// priority yüksek olan nesne, alanlar üst üste bindiğinde önce denenir (liste aşağıda azalan sıraya dizilir).
 const hotspots = [
   {
     id: "paddle",
