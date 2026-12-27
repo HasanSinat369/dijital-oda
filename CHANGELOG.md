@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-27
+- script.js içinde `getImageRect` fonksiyonunun üstüne döndürdüğü değerleri (konum, boyut, `scale`, `baseScale`) açıklayan yorum eklendi; davranış değişmedi.
+
 ## 2026-12-26
 - script.js içinde `hotspots` listesinin üstüne nesne alanlarını (`x`, `y`, `w`, `h`, `cutout`, `priority`) açıklayan yorum eklendi; davranış değişmedi.
 

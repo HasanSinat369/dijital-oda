@@ -165,6 +165,8 @@ function clampPan(baseScale){
   panY = Math.max(-maxY, Math.min(maxY, panY));
 }
 
+// Oda görselinin ekrandaki konumunu ve ölçeğini hesaplar (önce kaydırmayı sınırlar).
+// left/top/width/height ekran pikseli, scale doğal oda pikselinden ekrana çarpandır; baseScale zoom'suz ölçektir.
 function getImageRect(){
   const rect = scene.getBoundingClientRect();
   const baseScale = Math.min(rect.width / ROOM_WIDTH, rect.height / ROOM_HEIGHT);
