@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-28
+- script.js içinde `naturalFromPointer` fonksiyonunun üstüne ekran koordinatını doğal oda pikseline çevirdiğini ve oda dışında `null` döndürdüğünü anlatan yorum eklendi; davranış değişmedi.
+
 ## 2026-12-27
 - script.js içinde `getImageRect` fonksiyonunun üstüne döndürdüğü değerleri (konum, boyut, `scale`, `baseScale`) açıklayan yorum eklendi; davranış değişmedi.
 

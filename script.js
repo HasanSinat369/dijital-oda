@@ -187,6 +187,8 @@ function positionRoomImage(){
   roomImage.style.height = `${r.height}px`;
 }
 
+// Ekran koordinatını (clientX, clientY) odanın doğal piksel koordinatına çevirir.
+// Nokta oda görselinin dışındaysa null, değilse { x, y, rect } döndürür (rect: getImageRect sonucu).
 function naturalFromPointer(clientX, clientY){
   const r = getImageRect();
   const x = (clientX - r.left) / r.scale;
