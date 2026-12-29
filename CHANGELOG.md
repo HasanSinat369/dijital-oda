@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-29
+- script.js içinde `clampPan` fonksiyonunun üstüne kaydırma sınırlarının nasıl hesaplandığını (`PAN_MARGIN` payı, görsel sahneden küçükse 0) anlatan yorum eklendi; davranış değişmedi.
+
 ## 2026-12-28
 - script.js içinde `naturalFromPointer` fonksiyonunun üstüne ekran koordinatını doğal oda pikseline çevirdiğini ve oda dışında `null` döndürdüğünü anlatan yorum eklendi; davranış değişmedi.
 

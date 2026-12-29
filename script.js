@@ -155,6 +155,8 @@ function updateHintMode(){
   }
 }
 
+// panX/panY değerlerini, zoom'lu görsel sahneyi taşırdığı kadar (artı PAN_MARGIN) ile sınırlar.
+// Görsel sahneden küçükse o eksende kaydırma izni 0'dır. baseScale zoom'suz ölçektir.
 function clampPan(baseScale){
   const rect = scene.getBoundingClientRect();
   const imgW = ROOM_WIDTH * baseScale * zoom;
