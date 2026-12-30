@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2026-12-30
+- script.js içinde `findHotspotAt` fonksiyonunun üstüne nesne seçiminin öncelik sırasına göre yapıldığını ve eşleşme yoksa `null` döndürdüğünü anlatan yorum eklendi; davranış değişmedi.
+
 ## 2026-12-29
 - script.js içinde `clampPan` fonksiyonunun üstüne kaydırma sınırlarının nasıl hesaplandığını (`PAN_MARGIN` payı, görsel sahneden küçükse 0) anlatan yorum eklendi; davranış değişmedi.
 

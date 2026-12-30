@@ -241,6 +241,8 @@ function alphaHit(item, nx, ny){
   return false;
 }
 
+// Ekran koordinatındaki nesneyi döndürür; oda dışındaysa veya hiçbir nesneye denk gelmezse null.
+// hotspots öncelik sırasına dizili olduğundan, üst üste binen alanlarda önceliği yüksek olan seçilir.
 function findHotspotAt(clientX, clientY){
   const p = naturalFromPointer(clientX, clientY);
   if(!p) return null;
