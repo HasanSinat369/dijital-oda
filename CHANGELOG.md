@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2027-01-01
+- script.js içinde `openBubble` fonksiyonunun üstüne balonun nesnenin üstünde ortalandığını, ekran kenarlarına sıkıştırıldığını ve üstte sığmazsa altına açıldığını anlatan yorum eklendi; davranış değişmedi.
+
 ## 2026-12-31
 - script.js başındaki `ROOM_WIDTH`, `ROOM_HEIGHT`, `MIN_ZOOM`, `MAX_ZOOM`, `PAN_STEP` ve `ZOOM_STEP` sabitlerine ne anlama geldiklerini anlatan kısa satır sonu yorumları eklendi; davranış değişmedi.
 

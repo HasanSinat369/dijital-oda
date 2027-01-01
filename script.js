@@ -270,6 +270,9 @@ function closeBubble(){
   activeHotspot = null;
 }
 
+// Nesnenin konuşma balonunu açar ve ziyaret sayacını günceller.
+// Balon nesnenin üstünde ortalanır; yatayda ekran kenarından BUBBLE_MARGIN içeri sıkıştırılır,
+// üstte sığmazsa nesnenin altına açılır. Konum bir sonraki karede, balon ölçüleri belli olunca hesaplanır.
 function openBubble(item){
   activeHotspot = item;
   markVisited(item);
