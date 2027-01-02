@@ -1,5 +1,8 @@
 # Değişiklik Günlüğü
 
+## 2027-01-02
+- README.txt içindeki kullanım adımlarına ampul (ipucu) butonunun ne işe yaradığı eklendi ve dosyanın sonundaki geçmiş değişiklik maddelerinin üstüne "Sürüm notları:" başlığı konuldu; kod değişmedi.
+
 ## 2027-01-01
 - script.js içinde `openBubble` fonksiyonunun üstüne balonun nesnenin üstünde ortalandığını, ekran kenarlarına sıkıştırıldığını ve üstte sığmazsa altına açıldığını anlatan yorum eklendi; davranış değişmedi.
 

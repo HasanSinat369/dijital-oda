@@ -12,6 +12,7 @@ Kullanım:
 3. Nesnenin üzerine gelince parlama görünmeli.
 4. Tıklayınca konuşma balonu açılmalı.
 5. D tuşuna basarsan maskeleri kontrol amaçlı görünür/gizli yapabilirsin.
+6. Sol üstteki ampul butonuna basarsan tüm nesnelerin yerleri mavi parlamayla gösterilir; tekrar basınca kapanır.
 
 Klavye kısayolları:
 - Esc: açık konuşma balonunu kapatır.
@@ -21,6 +22,8 @@ Klavye kısayolları:
 - Ctrl / Cmd / Alt ile birlikte basılan tuşlar yok sayılır; tarayıcı kısayolları (ör. Ctrl+D, Ctrl++) normal çalışır.
 
 Metinleri değiştirmek için script.js içindeki hotspots listesindeki text alanlarını düzenle.
+
+Sürüm notları:
 
 - Oltanın tıklanılabilir alanı kaldırıldı.
 - Tenis raketinin solundaki asılı yapraklar kaldırılarak yerine gerçekçi balık eklendi.
